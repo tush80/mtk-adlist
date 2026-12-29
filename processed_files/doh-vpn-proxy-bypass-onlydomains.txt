@@ -703,20 +703,14 @@
 0.0.0.0 doh.bortzmeyer.fr
 0.0.0.0 cloudns.bosco.ovh
 0.0.0.0 mathislif.e.bostoncareercounselor.com
-0.0.0.0 scienc.eislife.bostoncareercounselor.com
 0.0.0.0 g.eometryislife.bostoncareercounselor.com
-0.0.0.0 mathisli.fe.bostoncareercounselor.com
 0.0.0.0 sc.ienceislife.bostoncareercounselor.com
 0.0.0.0 mathisl.ife.bostoncareercounselor.com
-0.0.0.0 science.islife.bostoncareercounselor.com
-0.0.0.0 ma.thislife.bostoncareercounselor.com
 0.0.0.0 freedih.bostoncareercounselor.com
-0.0.0.0 geometryislife.bostoncareercounselor.com
 0.0.0.0 login.bostoncareercounselor.com
 0.0.0.0 mathislife.bostoncareercounselor.com
 0.0.0.0 school.bostoncareercounselor.com
 0.0.0.0 studystuff.bostoncareercounselor.com
-0.0.0.0 thatswhattheywantyoutothink.bostoncareercounselor.com
 0.0.0.0 pakupaku.bounceme.net
 0.0.0.0 lenz.bouncers4rent.com
 0.0.0.0 dns.bovat.net
@@ -749,6 +743,7 @@
 0.0.0.0 dns.brono.cloud
 0.0.0.0 blooket.broomleigh.org
 0.0.0.0 goguardian.broomleigh.org
+0.0.0.0 linewize.broomleigh.org
 0.0.0.0 schoolwork.broomleigh.org
 0.0.0.0 81.brudnowski.eu
 0.0.0.0 81xyz.brudnowski.eu
@@ -1974,6 +1969,7 @@
 0.0.0.0 sefid.goooalir.co.uk
 0.0.0.0 ag.hostme.co.il
 0.0.0.0 support.infinityhalo.co.uk
+0.0.0.0 hcpss.keriss.co.id
 0.0.0.0 sammyspawnedhotspot.keriss.co.id
 0.0.0.0 dns.kloiber.co.at
 0.0.0.0 dns2.kloiber.co.at
@@ -2439,7 +2435,6 @@
 0.0.0.0 takhtakh.domyah.net
 0.0.0.0 watch-dexter.or-you-now.donciccio.net
 0.0.0.0 gpthinker.donghaiji.com
-0.0.0.0 toocoolforschool.donhoo.com
 0.0.0.0 amber.dornavolt.com
 0.0.0.0 birchpath.dornavolt.com
 0.0.0.0 brookcrystal.dornavolt.com
@@ -2646,6 +2641,7 @@
 0.0.0.0 safe.eaccelera.com
 0.0.0.0 safe01.eaccelera.com
 0.0.0.0 me-when-i-lie.eaglercraft.cc
+0.0.0.0 httpdns.nie.easebar.com
 0.0.0.0 adguard.easez.net
 0.0.0.0 5656io.easterndns.com
 0.0.0.0 aaaaaaaaaaaaaaaaa.easterndns.com
@@ -4255,6 +4251,7 @@
 0.0.0.0 ns.net.kg
 0.0.0.0 httpdns.n.netease.com
 0.0.0.0 httpdns-sdk.n.netease.com
+0.0.0.0 httpdns.nie.netease.com
 0.0.0.0 audiobooks.netlibrary.click
 0.0.0.0 abyssal-hunter.netlify.app
 0.0.0.0 amongusinreallifesussus.netlify.app
@@ -4470,6 +4467,7 @@
 0.0.0.0 httpdns.ocloud.oppomobile.com
 0.0.0.0 httpdns.push.oppomobile.com
 0.0.0.0 clashroyale.opticalize.com
+0.0.0.0 jazz-band-goated.malam.or.id
 0.0.0.0 dns.eu-frankfurt-1.oraclecloud.com
 0.0.0.0 dns.uk-london-1.oraclecloud.com
 0.0.0.0 dns.us-ashburn-1.oraclecloud.com
@@ -4903,6 +4901,8 @@
 0.0.0.0 hi.ryuflowing.org
 0.0.0.0 f1.dns.s3cure.me
 0.0.0.0 doh.sa-sa.eu
+0.0.0.0 pojkldfsdn.sdjkfnm.saahee.cn
+0.0.0.0 scienceforkids.saahee.cn
 0.0.0.0 ksd-resource.sababat.com
 0.0.0.0 adguard.app.sabino.pro
 0.0.0.0 pns2.sadraidc.com
@@ -5506,6 +5506,7 @@
 0.0.0.0 dns.twnic.tw
 0.0.0.0 adguard.twotigers.xyz
 0.0.0.0 dns.txq.life
+0.0.0.0 www-proxy.tykki.cyou
 0.0.0.0 ad.tzockt.beer
 0.0.0.0 blokuj.ujwie.co
 0.0.0.0 nitter.ujwie.co
@@ -5862,7 +5863,6 @@
 0.0.0.0 v22013121930515853.yourvserver.net
 0.0.0.0 fei.youtop.top
 0.0.0.0 dus.ysbs.uk
-0.0.0.0 doh.yspv.ru
 0.0.0.0 op.yt47v.cfd
 0.0.0.0 dns.ytpom.ru
 0.0.0.0 dns2.ytpom.ru
@@ -5961,7 +5961,6 @@
 0.0.0.0 123417.xyz
 0.0.0.0 123adsas.store
 0.0.0.0 123anonymous.com
-0.0.0.0 123app.info
 0.0.0.0 123book.info
 0.0.0.0 123book.org
 0.0.0.0 123goproxy.com
@@ -6039,7 +6038,6 @@
 0.0.0.0 260cf113f4b2df5946b13fe5d74a4ae3.top
 0.0.0.0 268222219.xyz
 0.0.0.0 27ssr.com
-0.0.0.0 2805hammandrive.shop
 0.0.0.0 281.info
 0.0.0.0 283e2b0c6e2ee43a1c6db7121b08468fd9af6432.com
 0.0.0.0 2a87.com
@@ -6663,6 +6661,7 @@
 0.0.0.0 apinodes.net
 0.0.0.0 apiserv.org
 0.0.0.0 apivpn.io
+0.0.0.0 apk-kuailian.com
 0.0.0.0 aplusvpn.com
 0.0.0.0 apolloskeep.com
 0.0.0.0 aportvpn.com
@@ -7196,8 +7195,6 @@
 0.0.0.0 bichvpn.ru
 0.0.0.0 bienna.ru
 0.0.0.0 bigbang.pics
-0.0.0.0 bigdih.shop
-0.0.0.0 bigdihuptheahh.buzz
 0.0.0.0 bigma.org
 0.0.0.0 bigmoney.cc
 0.0.0.0 bigquerycdn.com
@@ -7279,7 +7276,6 @@
 0.0.0.0 boccc.co
 0.0.0.0 boda12306.com
 0.0.0.0 bodvpn.com
-0.0.0.0 bog-bot.cfd
 0.0.0.0 boi9osyg1uwtyafn.com
 0.0.0.0 boldridges.com
 0.0.0.0 bolehvpn.net
@@ -7476,7 +7472,6 @@
 0.0.0.0 canvasarts.org
 0.0.0.0 capybaravpn.app
 0.0.0.0 carebuzz.io
-0.0.0.0 careersandjobs.org
 0.0.0.0 careproxy.com
 0.0.0.0 carnegle.com
 0.0.0.0 carpetcouriers.com
@@ -7779,6 +7774,7 @@
 0.0.0.0 corporationvpn.xyz
 0.0.0.0 corsproxy.io
 0.0.0.0 cosmohacker.space
+0.0.0.0 counttimes.online
 0.0.0.0 couplesow.com
 0.0.0.0 coverproxy.com
 0.0.0.0 covertproxy.com
@@ -7939,7 +7935,6 @@
 0.0.0.0 dedvpn.blog
 0.0.0.0 dedvpn.net
 0.0.0.0 dedvpn.xyz
-0.0.0.0 deep-henchman-excuse.cfd
 0.0.0.0 deeper.network
 0.0.0.0 deepstateplatypus.com
 0.0.0.0 deepwebvpn.net
@@ -9093,6 +9088,7 @@
 0.0.0.0 fotiaoqiang.vip
 0.0.0.0 fotiaoqiang.xyz
 0.0.0.0 fouwer.ru
+0.0.0.0 foxyvpnshop.com
 0.0.0.0 fproxy.net
 0.0.0.0 fqmfwhpx.com
 0.0.0.0 fqoqehwib.com
@@ -9605,7 +9601,6 @@
 0.0.0.0 happproxya.com
 0.0.0.0 happy-bean-roastery.com
 0.0.0.0 happy-vpn.com
-0.0.0.0 happydata.info
 0.0.0.0 happykuailian.com
 0.0.0.0 happykuailian.net
 0.0.0.0 harbor-lane-bistro.com
@@ -12551,6 +12546,7 @@
 0.0.0.0 proxystride.com
 0.0.0.0 proxysupply.com
 0.0.0.0 proxysurfing.org
+0.0.0.0 proxytea.com
 0.0.0.0 proxytime.net
 0.0.0.0 proxytitan.com
 0.0.0.0 proxytrue.xyz
@@ -12933,7 +12929,6 @@
 0.0.0.0 safesurfer.io
 0.0.0.0 safetysurf.net
 0.0.0.0 safeunblock.com
-0.0.0.0 safevpn.help
 0.0.0.0 safevpnphone.xyz
 0.0.0.0 safeweb.name
 0.0.0.0 safing.io
@@ -14106,7 +14101,6 @@
 0.0.0.0 ussecondline.com
 0.0.0.0 uswebproxy.com
 0.0.0.0 utopianpal.com
-0.0.0.0 utube.cc
 0.0.0.0 utyrqg.com
 0.0.0.0 uubb.website
 0.0.0.0 uuuu.loan
@@ -14529,7 +14523,6 @@
 0.0.0.0 vpnool.com
 0.0.0.0 vpnooo.com
 0.0.0.0 vpnoverview.com
-0.0.0.0 vpnpc.help
 0.0.0.0 vpnpie.org
 0.0.0.0 vpnplanet-free.ru
 0.0.0.0 vpnplus.help
@@ -14772,6 +14765,7 @@
 0.0.0.0 wiksa.com
 0.0.0.0 wildflower-bistro.com
 0.0.0.0 wilway.christmas
+0.0.0.0 wilway.today
 0.0.0.0 wimorala.ru
 0.0.0.0 windowbook92.com
 0.0.0.0 windscribe.com
@@ -14831,6 +14825,7 @@
 0.0.0.0 wssht.to
 0.0.0.0 wssss.shop
 0.0.0.0 wtjfiij.com
+0.0.0.0 wtools.eu
 0.0.0.0 wtysublink.com
 0.0.0.0 wuat2.xyz
 0.0.0.0 wuli009821.net
@@ -15332,7 +15327,6 @@
 0.0.0.0 ziyun.cyou
 0.0.0.0 zjavr.cn
 0.0.0.0 zjog12.site
-0.0.0.0 zkcfi3szz.online
 0.0.0.0 zlpa.loan
 0.0.0.0 znselxsz.com
 0.0.0.0 zoihvj9m.com
